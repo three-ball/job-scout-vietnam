@@ -31,7 +31,7 @@ Coi là hỏng nếu: bảng ghi thông tin đoán mò, dữ liệu cá nhân l�
 
 Cách giữ ba phần khớp nhau: cả ba dùng chung một thư mục dữ liệu và chung bộ script. Chỉ script được ghi JSON, và script kiểm tra dữ liệu trước khi ghi.
 
-## Ba skill
+## Các skill
 
 Tên lệnh có tiền tố plugin, vì Claude Code đặt tên lệnh của plugin như vậy.
 
@@ -106,6 +106,15 @@ Script kiểm tra: link phải là https, không trùng, chỉ có các trườn
 - Công ty hiện tại của người dùng tự ẩn.
 - Thêm so với bản cũ: cột và bộ lọc địa điểm.
 
+## Sửa CV theo tin (thêm ở 0.2.0)
+
+`/job-scout:cv <link tin>`: kiểm tra máy đọc được CV không, so từ khoá với JD, đề xuất sửa từng câu, người dùng duyệt rồi xuất HTML và PDF một cột.
+
+- **[chốt]** Không bịa: chỉ thêm điều người dùng xác nhận. `cv.py new` liệt kê số và tên mới xuất hiện để soát lại.
+- **[chốt]** Không chấm điểm ATS. Chỉ báo khớp bao nhiêu yêu cầu bắt buộc và thiếu gì.
+- **[chốt]** CV chỉ nằm trên máy.
+- Chưa làm: cover letter, sửa hàng loạt.
+
 ## Dữ liệu
 
 **[đề xuất]** Nằm ở `~/.job-scout/`, ngoài repo, để cập nhật plugin không mất dữ liệu và không ai lỡ commit hồ sơ của mình.
@@ -115,6 +124,7 @@ Script kiểm tra: link phải là https, không trùng, chỉ có các trườn
 | `profile.json` | Kỹ năng, số năm, địa điểm, tiêu chí, role đã chọn kèm từ khoá tìm. Không có tên, email, số điện thoại, code |
 | `jobs.json` | Tin, khoá theo URL |
 | `companies.json` | Kết quả tra công ty kèm ngày |
+| `cv/` | CV sửa theo từng tin. Có thông tin liên lạc nên không đăng lên đâu |
 | `index.html` | Bảng |
 | `artifact.txt` | Slug của artifact để đăng đè, hoặc `html` nếu không muốn đăng |
 
@@ -128,8 +138,9 @@ skills/profile/SKILL.md
 skills/scan/SKILL.md
 skills/review/SKILL.md
 skills/review/references/chrome.md
-scripts/common.py, scan.py, data.py, build.py
-assets/template.html
+skills/cv/SKILL.md
+scripts/common.py, scan.py, data.py, build.py, cv.py
+assets/template.html, cv.html
 data/company-links.json
 README.md, LICENSE
 ```

@@ -26,10 +26,17 @@ Cần [Claude Code](https://claude.com/claude-code) và Python 3.9 trở lên. K
 | `/job-scout:profile` | Chạy một lần đầu. Đọc CV, xin scan code (Allow/Deny), hỏi khoảng 10 câu, gợi ý 3-5 role kèm số tin đang mở, bạn chọn tối đa 3 |
 | `/job-scout:scan` | Chạy mỗi ngày. Quét tin mới, chấm độ khớp, tra công ty, rồi tự đưa ra bảng |
 | `/job-scout:review <công ty>` | Tra riêng một công ty |
+| `/job-scout:cv <link tin>` | So CV với JD, kiểm tra máy lọc (ATS) đọc được không, đề xuất sửa từng câu, bạn duyệt rồi xuất CV riêng cho tin đó |
 
 Mỗi lượt quét tự đưa ra bảng. Claude Code của bạn có công cụ artifact thì bảng được đăng lên claude.ai ở chế độ riêng tư, các lượt sau cập nhật đè cùng một link. Không có thì mở file `~/.job-scout/index.html`. Lượt quét đầu mất vài phút, cộng thêm thời gian Claude chấm tin và tra công ty.
 
 Hỗ trợ HCM, Hà Nội, Đà Nẵng và remote.
+
+### Sửa CV theo tin
+
+CV mới nằm ở `~/.job-scout/cv/`, file gốc giữ nguyên. Plugin chỉ thêm kỹ năng bạn xác nhận có làm, và không chấm "điểm ATS", vì mỗi công ty lọc một kiểu. Bản mới dùng mẫu một cột, không giữ giao diện CV cũ.
+
+Xuất PDF cần Chrome, Chromium hoặc Edge; không có thì bạn tự in từ file HTML. Để kiểm tra chữ trong PDF như máy lọc, cài thêm `pdftotext` (gói poppler) hoặc `pypdf`.
 
 ## Nguồn
 
@@ -43,6 +50,7 @@ Plugin không mở trang VOZ, vì `robots.txt` của họ cấm bot Claude. Bả
 - Hồ sơ, tin và bảng nằm ở `~/.job-scout/` trên máy bạn. Plugin không có server. Bảng, gồm cả nhận xét độ khớp, được đăng lên tài khoản claude.ai của bạn nếu có công cụ artifact, và chỉ bạn xem được cho tới khi bạn chia sẻ. Không muốn thì bảo Claude "chỉ dùng HTML". Muốn xoá thì xoá thư mục đó.
 - Chỉ scan code khi bạn chọn Allow và tự đưa đường dẫn. Claude được dặn chỉ đọc code, không mở `.env`, key hay file bí mật.
 - CV và code bạn cho đọc **sẽ gửi tới model AI** qua Claude Code. Kiểm tra quy định công ty trước khi trỏ vào code công ty.
+- CV đã sửa chứa số điện thoại và email nên chỉ nằm trên máy, không đăng lên artifact.
 - Hồ sơ chỉ lưu kỹ năng và tiêu chí. Script từ chối lưu nếu thấy email hoặc số điện thoại.
 
 ## Cần biết trước
@@ -60,7 +68,7 @@ Plugin không mở trang VOZ, vì `robots.txt` của họ cấm bot Claude. Bả
 python3 scripts/data.py --selftest
 ```
 
-Sửa script thì chạy thêm `common.py`, `scan.py --selftest` và `build.py --selftest`.
+Sửa script thì chạy thêm `common.py`, `scan.py --selftest`, `build.py --selftest` và `cv.py --selftest`.
 
 ## Giấy phép
 
