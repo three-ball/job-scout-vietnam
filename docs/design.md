@@ -38,7 +38,7 @@ Tên lệnh có tiền tố plugin, vì Claude Code đặt tên lệnh của plu
 ### `/job-scout:profile`: hiểu người dùng, chọn role
 
 1. Xin CV (PDF hoặc markdown).
-2. Hỏi có muốn cho đọc code không. **[chốt]** Chỉ đọc thư mục người dùng chỉ định. Trước khi đọc phải nói rõ: phần được đọc sẽ gửi tới model AI, và code công ty có thể bị công ty cấm. Bỏ qua `.env`, key, credential, kubeconfig. Không chạy code trong đó.
+2. Xin scan code, người dùng chọn Allow hoặc Deny. **[chốt]** Người dùng phải tự đưa đường dẫn, và chỉ đọc code trong thư mục đó. Trước khi đọc phải nói rõ: phần được đọc sẽ gửi tới model AI, và code công ty có thể bị công ty cấm. Bỏ qua `.env`, key, credential, kubeconfig. Không chạy code trong đó.
 3. Đối chiếu CV với code. Thứ có trong code mà CV không ghi thì hỏi "phần này bạn viết à?", không tự nhận giùm.
 4. **[chốt]** Grill 2-3 vòng, khoảng 10 câu, có option để chọn, chỉ hỏi điều CV và code không trả lời được: phần tự làm, địa điểm, lương mong muốn, tiếng Anh, live coding, công ty hiện tại, loại công ty muốn tránh.
 5. **[chốt]** Gợi ý 3-5 role, mỗi role ghi khớp gì, thiếu gì, số tin đang mở từ một lượt quét nhanh. Người dùng chọn tối đa 3, hoặc tự gõ role khác.

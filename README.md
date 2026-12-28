@@ -19,7 +19,7 @@ Cần [Claude Code](https://claude.com/claude-code) và Python 3.9 trở lên. K
 
 | Lệnh | Việc |
 |---|---|
-| `/job-scout:profile` | Chạy một lần đầu. Đọc CV, hỏi khoảng 10 câu, gợi ý 3-5 role kèm số tin đang mở, bạn chọn tối đa 3 |
+| `/job-scout:profile` | Chạy một lần đầu. Đọc CV, xin scan code (Allow/Deny), hỏi khoảng 10 câu, gợi ý 3-5 role kèm số tin đang mở, bạn chọn tối đa 3 |
 | `/job-scout:scan` | Chạy mỗi ngày. Quét tin mới, chấm độ khớp, tra công ty, cập nhật bảng |
 | `/job-scout:review <công ty>` | Tra riêng một công ty |
 
@@ -37,6 +37,7 @@ Plugin không mở trang VOZ, vì `robots.txt` của họ cấm bot Claude. Bả
 ## Dữ liệu của bạn
 
 - Hồ sơ, tin và bảng nằm ở `~/.job-scout/` trên máy bạn. Plugin không có server. Muốn xoá thì xoá thư mục đó.
+- Chỉ scan code khi bạn chọn Allow và tự đưa đường dẫn. Claude được dặn chỉ đọc code, không mở `.env`, key hay file bí mật.
 - CV và code bạn cho đọc **sẽ gửi tới model AI** qua Claude Code. Kiểm tra quy định công ty trước khi trỏ vào code công ty.
 - Hồ sơ chỉ lưu kỹ năng và tiêu chí. Script từ chối lưu nếu thấy email hoặc số điện thoại.
 

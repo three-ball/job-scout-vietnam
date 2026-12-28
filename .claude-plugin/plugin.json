@@ -1,6 +1,6 @@
 {
   "name": "job-scout",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tìm việc IT ở Việt Nam: hiểu background từ CV và code, gợi ý role, quét tin tuyển dụng, tra review công ty, lương, vòng phỏng vấn, rồi xuất một bảng.",
   "author": {
     "name": "three-ball",
