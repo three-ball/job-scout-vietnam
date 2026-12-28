@@ -1,0 +1,62 @@
+# job-scout-vietnam
+
+Plugin Claude Code giúp dân IT Việt Nam tìm việc: đọc CV, hỏi vài câu, gợi ý role, quét tin tuyển dụng, tra review công ty, rồi gom vào một bảng HTML trên máy bạn.
+
+*A Claude Code plugin for IT job hunting in Vietnam. It learns your background from your CV and code, suggests roles, scans job posts, looks up company reviews, and builds one local HTML table. Docs are in Vietnamese.*
+
+Mỗi dòng trong bảng có: link tin, mô tả ngắn, độ khớp với CV và lý do, số năm, tiếng Anh, các vòng phỏng vấn, có live coding không, lương JD ghi, lương người ta kể, review công ty, link nguồn. Không tìm thấy thì ghi "chưa rõ", không đoán.
+
+## Cài
+
+Cần [Claude Code](https://claude.com/claude-code) và Python 3.9 trở lên. Không cần cài thêm thư viện.
+
+```
+/plugin marketplace add three-ball/job-scout-vietnam
+/plugin install job-scout@job-scout-vietnam
+```
+
+## Dùng
+
+| Lệnh | Việc |
+|---|---|
+| `/job-scout:profile` | Chạy một lần đầu. Đọc CV, hỏi khoảng 10 câu, gợi ý 3-5 role kèm số tin đang mở, bạn chọn tối đa 3 |
+| `/job-scout:scan` | Chạy mỗi ngày. Quét tin mới, chấm độ khớp, tra công ty, cập nhật bảng |
+| `/job-scout:review <công ty>` | Tra riêng một công ty |
+
+Bảng nằm ở `~/.job-scout/index.html`, mở bằng trình duyệt. Lượt quét đầu mất vài phút, cộng thêm thời gian Claude chấm tin và tra công ty.
+
+Hỗ trợ HCM, Hà Nội, Đà Nẵng và remote.
+
+## Nguồn
+
+- **Tin tuyển dụng:** LinkedIn (trang công khai), VietnamWorks, [awesome-jobs/vietnam](https://github.com/awesome-jobs/vietnam). Có [Claude in Chrome](https://claude.com/chrome) thì thêm ITviec.
+- **Review:** kết quả tìm kiếm web cho VOZ, Glassdoor, Indeed, NodeFlair, Reddit, levels.fyi; đọc thêm note8.vn và Viblo. Có Chrome thì thêm ITviec và nhóm Telegram bạn chỉ định.
+
+Plugin không mở trang VOZ, vì `robots.txt` của họ cấm bot Claude. Bảng có link thread để bạn tự đọc.
+
+## Dữ liệu của bạn
+
+- Hồ sơ, tin và bảng nằm ở `~/.job-scout/` trên máy bạn. Plugin không có server. Muốn xoá thì xoá thư mục đó.
+- CV và code bạn cho đọc **sẽ gửi tới model AI** qua Claude Code. Kiểm tra quy định công ty trước khi trỏ vào code công ty.
+- Hồ sơ chỉ lưu kỹ năng và tiêu chí. Script từ chối lưu nếu thấy email hoặc số điện thoại.
+
+## Cần biết trước
+
+- Review, phỏng vấn, lương "người ta kể" là lời kể ẩn danh, chưa kiểm chứng.
+- Các trang tuyển dụng có thể cấm đọc tự động trong điều khoản của họ. Plugin quét chậm và dừng khi bị chặn, nhưng bạn tự chịu trách nhiệm khi dùng. Đừng chạy liên tục.
+- Trang đổi cấu trúc thì có thể đọc hỏng. Plugin sẽ in dòng `CẢNH BÁO`.
+- Plugin không nộp hồ sơ, không nhắn HR, không đăng nhập thay bạn.
+
+## Góp link review
+
+[`data/company-links.json`](data/company-links.json) là danh sách công ty kèm link công khai. Chỉ nhận link, không nhận nội dung review. Thêm xong chạy kiểm tra rồi gửi PR:
+
+```bash
+python3 scripts/data.py --selftest
+```
+
+Sửa script thì chạy thêm `common.py`, `scan.py --selftest` và `build.py --selftest`.
+
+## Giấy phép
+
+[MIT](LICENSE)

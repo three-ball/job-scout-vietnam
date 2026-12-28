@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bảng việc làm IT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#171513,#f0ece6);--dim:light-dark(#5d574f,#b0a89d);--line:light-dark(#d3cec6,#3a3530);--brick:light-dark(#b8321a,#f0836b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif}
+main{max-width:1500px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.02em}
+.note{color:var(--dim);max-width:75ch;margin:0 0 20px}
+form{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}
+label{display:grid;gap:4px;font-size:13px;color:var(--dim);flex:1 1 150px}
+select,input{font:inherit;font-size:16px;min-height:44px;width:100%;padding:0 10px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px}
+:focus-visible{outline:2px solid var(--brick);outline-offset:2px}
+#count{margin:0 0 10px;font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--panel);table-layout:fixed}
+th{position:sticky;top:0;background:var(--ink);color:var(--bg);text-align:left;font-size:13px;padding:10px 12px;z-index:1}
+td{vertical-align:top;padding:14px 12px;border-top:1px solid var(--line);overflow-wrap:anywhere;font-size:14px}
+th:nth-child(1){width:23%}th:nth-child(2){width:15%}th:nth-child(3){width:10%}th:nth-child(4){width:18%}th:nth-child(5){width:12%}th:nth-child(7){width:9%}
+a{color:var(--brick);text-underline-offset:2px}
+.job{font-weight:700;font-size:15px}
+p{margin:0}td p+p{margin-top:4px}
+.dim{color:var(--dim);font-size:13px}
+b.cao,b.không{color:var(--brick)}
+tr.closed{opacity:.55}
+@media(max-width:1000px){
+ table,tbody,tr,td{display:block;width:100%}thead{display:none}table{background:none}
+ tr{background:var(--panel);margin-bottom:14px;padding:6px 0}
+ td{border:0;padding:8px 14px}
+ td[data-l]::before{content:attr(data-l);display:block;font-size:13px;color:var(--dim)}
+ td a{display:inline-block;padding:4px 0}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Bảng việc làm IT</h1>
+<p class="note">Cập nhật <span id="upd"></span>. Xếp theo độ khớp<span id="pref"></span>. Review, phỏng vấn và lương "người ta kể" là lời kể ẩn danh trên mạng, chưa kiểm chứng. "Chưa rõ" là đã tra mà không thấy; "chưa tra" là chưa tìm.</p>
+<form id="f">
+<label for="q">Tìm vị trí, công ty<input id="q" type="search"></label>
+<label for="role">Vị trí<select id="role"><option value="">Tất cả</option></select></label>
+<label for="place">Địa điểm<select id="place"><option value="">Tất cả</option></select></label>
+<label for="fit">Độ khớp<select id="fit"><option value="">Tất cả</option><option>cao</option><option>vừa</option><option>thấp</option></select></label>
+<label for="live">Live coding<select id="live"><option value="">Tất cả</option><option>không</option><option>chưa rõ</option><option>có</option><option>chưa tra</option></select></label>
+<label for="status">Trạng thái<select id="status"><option value="">Tất cả</option><option>mới</option><option>đang mở</option><option>đã đóng</option></select></label>
+</form>
+<p id="count" role="status"></p>
+<table><thead><tr><th>Vị trí</th><th>Độ khớp</th><th>Yêu cầu</th><th>Phỏng vấn</th><th>Lương</th><th>Review công ty</th><th>Nguồn</th></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),F=['q','role','place','fit','live','status'];
+const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
+const link=(s,u,c)=>{const a=el('a',c,s);a.href=u;a.target='_blank';a.rel='noopener noreferrer';return a};
+const p=(s,c)=>el('p',c,s);
+const cell=(l,...k)=>{const d=el('td');if(l)d.dataset.l=l;d.append(...k);return d};
+const strong=(cls,s,rest)=>{const e=p('');e.append(el('b',cls,s),rest);return e};
+$('upd').textContent=D.updated;if(D.avoid_live)$('pref').textContent=', rồi tới live coding: không, chưa rõ, có';
+[...new Set(D.jobs.map(j=>j.role))].sort().forEach(r=>$('role').append(el('option','',r)));
+[...new Set(D.jobs.flatMap(j=>j.places))].sort().forEach(r=>$('place').append(el('option','',r)));
+try{const s=JSON.parse(localStorage.getItem('jobs-f')||'{}');F.forEach(k=>{if(s[k])$(k).value=s[k]})}catch{}
+const NONE={review:'chưa tra',interview:'chưa tra',live:'chưa tra',salary_said:'chưa tra',sources:[]};
+D.jobs.forEach(j=>{
+  const c=D.companies[j.co]||NONE,t=el('tr',j.status==='đã đóng'?'closed':'');
+  const h=p('');h.append(link(j.title,j.url,'job'));
+  const src=[link(j.source+' (tin tuyển)',j.url),...c.sources.map(s=>s.url?link(s.name,s.url):el('span','',s.name))].map(x=>{const e=p('');e.append(x);return e});
+  t.append(cell('',h,p(j.company+' · '+j.places.join(', ')),p(j.summary),p(`${j.role} · ${j.status} · đăng ${j.posted} · thấy ${j.first_seen}`,'dim')),
+    cell('Độ khớp',strong(j.fit,j.fit,''),p(j.fit_why)),
+    cell('Yêu cầu',p('Năm: '+j.years),p('Tiếng Anh: '+j.english)),
+    cell('Phỏng vấn',(()=>{const e=p('Live coding: ');e.append(el('b',c.live,c.live));return e})(),p(c.interview)),
+    cell('Lương',p('JD ghi: '+j.salary_jd),p('Người ta kể: '+c.salary_said)),
+    cell('Review công ty',p(c.review)),cell('Nguồn',...src));
+  j.live=c.live;j.tr=t;$('rows').append(t);
+});
+function show(){
+  const v=Object.fromEntries(F.map(k=>[k,$(k).value])),q=v.q.trim().toLowerCase();let n=0;
+  D.jobs.forEach(j=>{const ok=(!q||(j.title+' '+j.company).toLowerCase().includes(q))&&F.slice(1).every(k=>!v[k]||(k==='place'?j.places.includes(v[k]):j[k]===v[k]));j.tr.hidden=!ok;j.tr.style.display=ok?'':'none';n+=ok});
+  $('count').textContent=n?`${n}/${D.jobs.length} tin`:'Không có tin nào khớp bộ lọc';
+  try{localStorage.setItem('jobs-f',JSON.stringify(v))}catch{}
+}
+$('f').addEventListener('input',show);$('f').addEventListener('submit',e=>e.preventDefault());show();
+</script>
+</body>
+</html>

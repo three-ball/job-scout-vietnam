@@ -1,0 +1,575 @@
+{
+ "threads": [
+  {
+   "title": "Event box CNTT 2023: kinh nghiệm phỏng vấn",
+   "url": "https://voz.vn/t/event-box-cntt-2023-chia-se-kinh-nghiem-phong-van.694369/"
+  },
+  {
+   "title": "Review phỏng vấn các công ty CNTT",
+   "url": "https://voz.vn/t/review-phong-van-cac-cong-ty-cntt.206897/"
+  },
+  {
+   "title": "Review công ty CNTT, viết tắt tên",
+   "url": "https://voz.vn/t/review-cong-ty-cntt-boi-het-vao-viet-tat-ten-moi-cty.677450/"
+  },
+  {
+   "title": "Review phỏng vấn thực tập IT",
+   "url": "https://voz.vn/t/review-phong-van-thuc-tap-it.280648/"
+  }
+ ],
+ "companies": {
+  "ANDPAD": {
+   "match": [
+    "andpad"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/andpad-vietnam-co-ltd/review"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-43381513"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-43306054"
+    }
+   ]
+  },
+  "AXON Networks": {
+   "match": [
+    "axon networks"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-30235127"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-35763643"
+    }
+   ]
+  },
+  "Bakuun": {
+   "match": [
+    "bakuun"
+   ],
+   "links": [
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Reviews/Bakuun-com-Reviews-E1558536.htm"
+    }
+   ]
+  },
+  "Canonical": {
+   "match": [
+    "canonical"
+   ],
+   "links": [
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Interview/Canonical-Site-Reliability-Engineer-Interview-Questions-EI_IE230560.0,9_KO10,35.htm"
+    },
+    {
+     "source": "Bài kể",
+     "url": "https://sahravadrot.com/articles/canonical-hiring-process"
+    }
+   ]
+  },
+  "Con Cưng": {
+   "match": [
+    "con cưng"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/con-cung/review"
+    }
+   ]
+  },
+  "EmbedIT": {
+   "match": [
+    "embedit"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-44016916"
+    }
+   ]
+  },
+  "Endava": {
+   "match": [
+    "endava"
+   ],
+   "links": [
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Interview/Endava-Interview-E233751-RVW98754795.htm"
+    }
+   ]
+  },
+  "fram": {
+   "match": [
+    "fram"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/fram/review"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-30438979"
+    }
+   ]
+  },
+  "Galaxy FinX": {
+   "match": [
+    "galaxy finx"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-44253760"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-42551761"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-36658138"
+    }
+   ]
+  },
+  "GeoComply": {
+   "match": [
+    "geocomply"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/geocomply-geotech-hub-vietnam/review"
+    },
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.co.in/Interview/GeoComply-Interview-E2333177-RVW72344450.htm"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-38882513"
+    }
+   ]
+  },
+  "Hello Health": {
+   "match": [
+    "hello health"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/hello-health-group/review"
+    }
+   ]
+  },
+  "Home Credit": {
+   "match": [
+    "home credit"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/home-credit-vietnam/review"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.1269013/"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-43441900"
+    },
+    {
+     "source": "Trang tuyển dụng",
+     "url": "https://career.homecredit.vn/vn/"
+    }
+   ]
+  },
+  "Hubble": {
+   "match": [
+    "hubble"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/hubble-pte-ltd/review"
+    }
+   ]
+  },
+  "Intrepid": {
+   "match": [
+    "intrepid"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/intrepid/review"
+    }
+   ]
+  },
+  "IVC": {
+   "match": [
+    "ivc"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/ivc-isb-vietnam/review"
+    }
+   ]
+  },
+  "LeapXpert": {
+   "match": [
+    "leapxpert"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-38209587"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-38209152"
+    }
+   ]
+  },
+  "Metacrew": {
+   "match": [
+    "metacrew"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/metacrew/review"
+    }
+   ]
+  },
+  "MoMo": {
+   "match": [
+    "momo"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/m_service-momo/review"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.1258526/post-43544550"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.1217649/"
+    }
+   ]
+  },
+  "Motorola Solutions": {
+   "match": [
+    "motorola"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-44772794"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-44773392"
+    }
+   ]
+  },
+  "OceanNet": {
+   "match": [
+    "oceannet"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/oceannet-software/review"
+    }
+   ]
+  },
+  "OL Vietnam": {
+   "match": [
+    "ol vietnam"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/ol-vietnam/review"
+    },
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Interview/Orange-Logic-Interview-E361256-RVW103513838.htm"
+    }
+   ]
+  },
+  "Onpoint": {
+   "match": [
+    "onpoint"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/onpoint/review"
+    }
+   ]
+  },
+  "OPSWAT": {
+   "match": [
+    "opswat"
+   ],
+   "links": [
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Interview/OPSWAT-Interview-Questions-E266447.htm"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-43255440"
+    },
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/opswat-software-vietnam/review"
+    },
+    {
+     "source": "note8",
+     "url": "https://note8.vn/viec-lam-dn/cong-ty-tnhh-phan-mem-opswat-viet-nam-opswat-software-vietnam-3089"
+    }
+   ]
+  },
+  "PAL Tech": {
+   "match": [
+    "pal tech"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/pal-tech/review"
+    }
+   ]
+  },
+  "Qualgo": {
+   "match": [
+    "qualgo"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.694369/post-43823823"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-40947783"
+    },
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/qualgo-technologies/review"
+    },
+    {
+     "source": "note8",
+     "url": "https://note8.vn/phong-van-dn/cong-ty-tnhh-qualgo-technologies-vietnam-16200"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/p/40645978/"
+    }
+   ]
+  },
+  "Saigon Technology": {
+   "match": [
+    "saigon technology"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/saigon-technology/review"
+    }
+   ]
+  },
+  "SkyLab": {
+   "match": [
+    "skylab"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.677450/post-23647365"
+    }
+   ]
+  },
+  "soxes": {
+   "match": [
+    "soxes"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/soxes-ag/review"
+    }
+   ]
+  },
+  "Spartan": {
+   "match": [
+    "spartan"
+   ],
+   "links": [
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-39745653"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-36402726"
+    }
+   ]
+  },
+  "SPS": {
+   "match": [
+    "sps"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/sps-vietnam/review"
+    }
+   ]
+  },
+  "Techcombank": {
+   "match": [
+    "techcombank"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/techcombank/review"
+    }
+   ]
+  },
+  "Timo": {
+   "match": [
+    "timo"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/timo/review"
+    }
+   ]
+  },
+  "UrBox": {
+   "match": [
+    "urbox"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/urbox/review"
+    }
+   ]
+  },
+  "VNGGames": {
+   "match": [
+    "vnggames"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/vnggames/review"
+    }
+   ]
+  },
+  "VUS": {
+   "match": [
+    "vus"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/vus/review"
+    }
+   ]
+  },
+  "Yum": {
+   "match": [
+    "yum"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/yum-digital-technology-vietnam/review"
+    }
+   ]
+  },
+  "Zalo": {
+   "match": [
+    "zalo"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/zalo/review"
+    },
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Interview/Zalo-Interview-Questions-E2931524.htm"
+    },
+    {
+     "source": "NodeFlair",
+     "url": "https://nodeflair.com/companies/zalo/interviews"
+    },
+    {
+     "source": "Viblo",
+     "url": "https://viblo.asia/p/tu-cu-truot-caladan-den-offer-mid-level-tai-zalo-1QLxnya04Aw"
+    }
+   ]
+  },
+  "ZaloPay": {
+   "match": [
+    "zalopay"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/zalopay/review"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-44553387"
+    },
+    {
+     "source": "VOZ",
+     "url": "https://voz.vn/t/x.515355/post-44554894"
+    },
+    {
+     "source": "Glassdoor",
+     "url": "https://www.glassdoor.com/Interview/ZaloPay-Interview-Questions-E4832300.htm"
+    }
+   ]
+  },
+  "Zyneric": {
+   "match": [
+    "zyneric"
+   ],
+   "links": [
+    {
+     "source": "ITviec",
+     "url": "https://itviec.com/companies/zyneric/review"
+    }
+   ]
+  }
+ }
+}

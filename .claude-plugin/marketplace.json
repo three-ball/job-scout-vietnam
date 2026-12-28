@@ -1,0 +1,13 @@
+{
+  "name": "job-scout-vietnam",
+  "owner": {
+    "name": "three-ball"
+  },
+  "plugins": [
+    {
+      "name": "job-scout",
+      "source": "./",
+      "description": "Tìm việc IT ở Việt Nam: quét tin, chấm độ khớp với CV, tra review công ty."
+    }
+  ]
+}

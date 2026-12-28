@@ -1,0 +1,19 @@
+{
+  "name": "job-scout",
+  "version": "0.1.0",
+  "description": "Tìm việc IT ở Việt Nam: hiểu background từ CV và code, gợi ý role, quét tin tuyển dụng, tra review công ty, lương, vòng phỏng vấn, rồi xuất một bảng.",
+  "author": {
+    "name": "three-ball",
+    "url": "https://github.com/three-ball"
+  },
+  "repository": "https://github.com/three-ball/job-scout-vietnam",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "vietnam",
+    "viec-lam",
+    "it",
+    "interview",
+    "company-review"
+  ]
+}
